@@ -1,0 +1,7 @@
+# Operating thresholds. Choose them from VALIDATION results (evaluate.py --sweep), never from test.
+input_size: 416
+confidence: {crop: 0.4, weed: 0.55}
+nms_iou: 0.45
+max_detections: 100
+min_side: 64      # frames smaller than this on either side are rejected
+max_side: 8192

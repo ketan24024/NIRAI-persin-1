@@ -1,0 +1,4 @@
+split,source,file,decision,reason,reviewer,review_date
+train,sesame_cc0,agri_0_3720.jpeg,exclude,Flipped copy of agri_0_5786 (alignment p90 0.77 px). Kept copy boxes more plants.,Claude (delegated by Ketan Guthala instruction 2026-12-28); not human image review,2026-12-28
+train,sesame_cc0,agri_0_2533.jpeg,exclude,Flipped copy of agri_0_8935 (p90 0.94 px). Kept copy boxes one more plant.,Claude (delegated by Ketan Guthala instruction 2026-12-28); not human image review,2026-12-28
+val,figshare_sesame,IMG_20230412_183222_jpg.rf.0627762ead5ce70ecf044e404d8baef3.jpg,exclude,Mirrored copy of IMG_20230412_183132 (p90 1.0 px) with matching boxes.,Claude (delegated by Ketan Guthala instruction 2026-12-28); not human image review,2026-12-28

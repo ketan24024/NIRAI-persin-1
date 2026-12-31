@@ -1,0 +1,93 @@
+{
+  "model": "nirai_yolo11n_v2",
+  "results": {
+    "crop_near_weed": {
+      "crops_total": 1,
+      "crops_found": 1,
+      "weeds_total": 1,
+      "weeds_found": 1,
+      "crop_as_weed": 0,
+      "false_boxes": 0
+    },
+    "overlap_a": {
+      "crops_total": 2,
+      "crops_found": 1,
+      "weeds_total": 0,
+      "weeds_found": 0,
+      "crop_as_weed": 0,
+      "false_boxes": 0
+    },
+    "overlap_b": {
+      "crops_total": 2,
+      "crops_found": 1,
+      "weeds_total": 0,
+      "weeds_found": 0,
+      "crop_as_weed": 0,
+      "false_boxes": 0
+    },
+    "small_a": {
+      "crops_total": 13,
+      "crops_found": 11,
+      "weeds_total": 0,
+      "weeds_found": 0,
+      "crop_as_weed": 0,
+      "false_boxes": 8
+    },
+    "small_b": {
+      "crops_total": 10,
+      "crops_found": 6,
+      "weeds_total": 0,
+      "weeds_found": 0,
+      "crop_as_weed": 0,
+      "false_boxes": 6
+    },
+    "small_weed": {
+      "crops_total": 0,
+      "crops_found": 0,
+      "weeds_total": 1,
+      "weeds_found": 1,
+      "crop_as_weed": 0,
+      "false_boxes": 0
+    },
+    "low_light_weed": {
+      "crops_total": 0,
+      "crops_found": 0,
+      "weeds_total": 1,
+      "weeds_found": 1,
+      "crop_as_weed": 0,
+      "false_boxes": 1
+    },
+    "low_light_crop": {
+      "crops_total": 1,
+      "crops_found": 1,
+      "weeds_total": 0,
+      "weeds_found": 0,
+      "crop_as_weed": 0,
+      "false_boxes": 0
+    },
+    "soil_debris": {
+      "crops_total": 0,
+      "crops_found": 0,
+      "weeds_total": 0,
+      "weeds_found": 0,
+      "crop_as_weed": 0,
+      "false_boxes": 0
+    },
+    "ambiguous_dry": {
+      "crops_total": 0,
+      "crops_found": 0,
+      "weeds_total": 1,
+      "weeds_found": 1,
+      "crop_as_weed": 0,
+      "false_boxes": 0
+    },
+    "ambiguous_label": {
+      "crops_total": 1,
+      "crops_found": 0,
+      "weeds_total": 0,
+      "weeds_found": 0,
+      "crop_as_weed": 1,
+      "false_boxes": 0
+    }
+  }
+}

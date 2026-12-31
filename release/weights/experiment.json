@@ -1,0 +1,28 @@
+{
+  "experiment": "nirai_yolo11n_v2",
+  "config": {
+    "experiment": "nirai_yolo11n_baseline",
+    "model": "yolo11n.pt",
+    "data": "configs/data.yaml",
+    "imgsz": 416,
+    "epochs": 100,
+    "batch": 8,
+    "seed": 42,
+    "device": "cpu",
+    "workers": 0,
+    "cache": false,
+    "patience": 25,
+    "close_mosaic": 10
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+    "torch": "2.16.0+cu132",
+    "ultralytics": "8.4.253",
+    "cuda_available": false,
+    "cuda_version": null,
+    "gpu": null
+  },
+  "dataset_version": "2049e0a26661",
+  "epochs_completed": 90
+}

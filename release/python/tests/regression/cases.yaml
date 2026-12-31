@@ -1,0 +1,102 @@
+dataset_version: 96e681e7c732
+cases:
+- id: crop_near_weed
+  image: crop_near_weed.jpg
+  category: crop near weed
+  kind: synthetic
+  note: two test images side by side
+  truth:
+  - [0, 17.0, 95.0, 499.0, 383.0]
+  - [1, 612.0, 109.0, 764.0, 413.0]
+- id: overlap_a
+  image: overlap_a.jpg
+  category: overlapping plants
+  kind: real
+  note: two overlapping crops
+  truth:
+  - [0, 7.0, 87.0, 317.0, 442.0]
+  - [0, 245.0, 158.0, 512.0, 484.0]
+- id: overlap_b
+  image: overlap_b.jpg
+  category: overlapping plants
+  kind: real
+  note: two overlapping crops
+  truth:
+  - [0, 14.0, 3.0, 379.0, 350.0]
+  - [0, 140.0, 170.0, 510.0, 512.0]
+- id: small_a
+  image: small_a.jpg
+  category: small plants
+  kind: real
+  note: many small seedlings; labels are known to be incomplete
+  truth:
+  - [0, 340.0, 308.0, 376.0, 343.0]
+  - [0, 387.0, 307.0, 445.0, 350.0]
+  - [0, 287.0, 164.0, 326.0, 206.0]
+  - [0, 385.0, 209.0, 412.0, 236.0]
+  - [0, 368.0, 123.0, 406.0, 163.0]
+  - [0, 374.0, 64.0, 408.0, 102.0]
+  - [0, 25.0, 123.0, 65.0, 170.0]
+  - [0, 60.0, 36.0, 140.0, 90.0]
+  - [0, 33.0, 264.0, 130.0, 373.0]
+  - [0, 96.0, 380.0, 148.0, 420.0]
+  - [0, 151.0, 359.0, 225.0, 407.0]
+  - [0, 302.0, 387.0, 411.0, 439.0]
+  - [0, 299.0, 1.0, 351.0, 47.0]
+- id: small_b
+  image: small_b.jpg
+  category: small plants
+  kind: real
+  note: many small seedlings; labels are known to be incomplete
+  truth:
+  - [0, 100.0, 252.0, 143.0, 295.0]
+  - [0, 270.0, 188.0, 348.0, 244.0]
+  - [0, 424.0, 278.0, 459.0, 314.0]
+  - [0, 286.0, 385.0, 314.0, 429.0]
+  - [0, 348.0, 272.0, 371.0, 300.0]
+  - [0, 366.0, 74.0, 419.0, 113.0]
+  - [0, 178.0, 39.0, 207.0, 67.0]
+  - [0, 264.0, 21.0, 298.0, 51.0]
+  - [0, 421.0, 172.0, 463.0, 200.0]
+  - [0, 8.0, 9.0, 69.0, 38.0]
+- id: small_weed
+  image: small_weed.jpg
+  category: small weeds
+  kind: synthetic
+  note: weed shrunk to quarter size on an enlarged soil patch
+  truth:
+  - [1, 218.8, 234.2, 316.3, 328.0]
+- id: low_light_weed
+  image: low_light_weed.jpg
+  category: low lighting
+  kind: synthetic
+  note: brightness scaled to 35 percent
+  truth:
+  - [1, 75.0, 61.0, 512.0, 431.0]
+- id: low_light_crop
+  image: low_light_crop.jpg
+  category: low lighting
+  kind: synthetic
+  note: brightness scaled to 35 percent
+  truth:
+  - [0, 17.0, 95.0, 499.0, 383.0]
+- id: soil_debris
+  image: soil_debris.jpg
+  category: soil and debris
+  kind: synthetic
+  note: plant-free crop of a test image; any detection is a false box
+  truth: []
+- id: ambiguous_dry
+  image: ambiguous_dry.jpg
+  category: ambiguous
+  kind: real
+  note: dry, straggly weed with no clear outline
+  truth:
+  - [1, 51.0, 15.0, 487.0, 486.0]
+- id: ambiguous_label
+  image: ambiguous_label.jpg
+  category: ambiguous
+  kind: real
+  note: labelled crop but leaves differ from typical sesame
+  truth:
+  - [0, 49.0, 155.0, 476.0, 403.0]

@@ -1,0 +1,8 @@
+{
+  "frame_id": "soil_debris",
+  "timestamp_ms": null,
+  "image_width": 512,
+  "image_height": 512,
+  "coordinate_space": "original_image_pixels",
+  "detections": []
+}

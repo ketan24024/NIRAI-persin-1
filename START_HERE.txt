@@ -1,0 +1,5 @@
+Read documents/handover_person2_person4.md first.
+release/ is the verified baseline; documents/ is newer than release/docs/.
+
+PENDING: Android device, rover camera and physical robot tests. Robot readiness is not claimed.
+UNDECIDED: Ultralytics AGPL-3.0 and the figshare licence statement (documents/BLOCKERS.md).

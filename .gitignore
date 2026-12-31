@@ -1,0 +1,16 @@
+# data, models and generated output stay out of Git until the team agrees on LFS or an artifact store
+ai_engine/data/raw/*
+ai_engine/data/processed/*
+ai_engine/data/working/*
+!ai_engine/data/**/.gitkeep
+ai_engine/models/
+ai_engine/runs/
+ai_engine/releases/
+ai_engine/export/artifacts/
+*.pt
+*.onnx
+*.tflite
+__pycache__/
+.pytest_cache/
+.venv/
+.env

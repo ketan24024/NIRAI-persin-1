@@ -1,0 +1,14 @@
+# Tested on Linux, Python 3.13 (numpy 2.5 needs Python >= 3.12).
+# CPU-only development (see ../docs/setup_windows.md). On Windows the PyPI torch wheel is CPU-only.
+# ultralytics pulls in nvidia-ml-py, a small pure-Python GPU monitoring library; it is not CUDA.
+torch==2.16.0
+torchvision==0.29.2
+ultralytics==8.4.253
+numpy==2.5.5
+opencv-python==5.1.0.95
+PyYAML==6.0.5
+matplotlib==3.11.2
+onnx==1.24.0
+onnxruntime==1.32.0
+onnxslim==0.1.101
+pytest==9.2.0
