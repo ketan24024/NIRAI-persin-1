@@ -1,0 +1,12 @@
+experiment: nirai_yolo11n_baseline
+model: yolo11n.pt      # COCO-pretrained nano model
+data: configs/data.yaml
+imgsz: 416
+epochs: 100
+batch: 8               # for a 16 GB CPU-only laptop; lower to 4 if memory runs short
+seed: 42
+device: cpu            # no NVIDIA GPU on the development laptop
+workers: 0             # Ultralytics uses 0 on CPU anyway (no extra loader processes)
+cache: false           # do not hold the images in RAM
+patience: 25
+close_mosaic: 10

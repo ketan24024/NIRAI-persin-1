@@ -1,0 +1,23 @@
+# Same as e1 at 640, aimed at small weeds
+experiment: e2_ft640_aug
+model: releases/0.2.0/weights/best.pt
+data: configs/data.yaml
+imgsz: 640
+epochs: 25
+batch: 8
+seed: 42
+device: cpu
+workers: 0
+cache: false
+patience: 15
+close_mosaic: 8
+overrides:
+  hsv_h: 0.02
+  hsv_s: 0.7
+  hsv_v: 0.6
+  degrees: 15
+  scale: 0.6
+  flipud: 0.5
+  optimizer: AdamW
+  lr0: 0.001
+  warmup_epochs: 1

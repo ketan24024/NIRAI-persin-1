@@ -14,3 +14,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 .env
+ai_engine/data/
+ai_engine/datasets/
+ai_engine/reports/
+_to_delete/

@@ -1,0 +1,23 @@
+# Fine-tune 0.2.0 at 416 with stronger light/geometry augmentation
+experiment: e1_ft416_aug
+model: releases/0.2.0/weights/best.pt
+data: configs/data.yaml
+imgsz: 416
+epochs: 30
+batch: 8
+seed: 42
+device: cpu
+workers: 0
+cache: false
+patience: 15
+close_mosaic: 8
+overrides:
+  hsv_h: 0.02
+  hsv_s: 0.7
+  hsv_v: 0.6
+  degrees: 15
+  scale: 0.6
+  flipud: 0.5
+  optimizer: AdamW
+  lr0: 0.001
+  warmup_epochs: 1

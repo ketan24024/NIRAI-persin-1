@@ -1,0 +1,8 @@
+# Provisional: must be agreed with Person 4 before it is frozen.
+version: "0.1-draft"
+classes: {0: crop, 1: weed}
+# Per source dataset: source class id -> project class id. Unlisted ids are an error.
+sources:
+  sesame_cc0: {0: 0, 1: 1}
+  figshare_sesame: {0: 0, 1: 1}
+  team_photos: {0: 0, 1: 1}

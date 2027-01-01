@@ -1,0 +1,20 @@
+{
+  "frame_id": "small_weed",
+  "timestamp_ms": null,
+  "image_width": 512,
+  "image_height": 512,
+  "coordinate_space": "original_image_pixels",
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "weed",
+      "confidence": 0.7063,
+      "bbox_xyxy": [
+        215.5,
+        229.8,
+        314.0,
+        330.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# TFLite/NCNN export. Linux x86 (or WSL) / macOS only for TFLite.
+-r requirements.txt
+litert-torch==0.12.0
+ai-edge-litert==2.5.0
+ncnn==1.0.20261020
+pnnx==20261020

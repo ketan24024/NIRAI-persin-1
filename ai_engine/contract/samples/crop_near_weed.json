@@ -1,0 +1,31 @@
+{
+  "frame_id": "crop_near_weed",
+  "timestamp_ms": null,
+  "image_width": 1024,
+  "image_height": 512,
+  "coordinate_space": "original_image_pixels",
+  "detections": [
+    {
+      "class_id": 1,
+      "class_name": "weed",
+      "confidence": 0.7319,
+      "bbox_xyxy": [
+        618.8,
+        114.6,
+        780.8,
+        417.2
+      ]
+    },
+    {
+      "class_id": 0,
+      "class_name": "crop",
+      "confidence": 0.7062,
+      "bbox_xyxy": [
+        18.2,
+        94.1,
+        500.5,
+        380.1
+      ]
+    }
+  ]
+}

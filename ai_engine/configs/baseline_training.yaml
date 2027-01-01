@@ -1,0 +1,15 @@
+# Record of how Release 0.2.0 was trained (from models/nirai_yolo11n_v2/experiment.json). Do not edit to tune;
+# copy to configs/experiments/ instead. Dataset: data/processed/v2 (id 2049e0a26661), not v2.4.
+experiment: nirai_yolo11n_baseline
+model: yolo11n.pt
+data: configs/data.yaml
+imgsz: 416
+epochs: 100          # stopped early at 90
+batch: 8
+seed: 42
+device: cpu
+workers: 0
+cache: false
+patience: 25
+close_mosaic: 10
+# Environment: Linux cloud CPU, Python 3.13.18, torch 2.16.0, Ultralytics 8.4.253. No GPU.
