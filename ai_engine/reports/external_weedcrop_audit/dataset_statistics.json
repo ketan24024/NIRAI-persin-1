@@ -1,0 +1,159 @@
+{
+ "total_images": 2822,
+ "splits": {
+  "train": {
+   "images": 2469,
+   "labels": 2469,
+   "source_names": 823,
+   "boxes": {
+    "crop": 762,
+    "weed": 11771
+   },
+   "weed_box_share": 0.939,
+   "images_by_content": {
+    "weed_only": 2158,
+    "no_boxes": 101,
+    "crop_only": 89,
+    "both": 121
+   },
+   "boxes_per_image": {
+    "mean": 5.08,
+    "max": 22
+   },
+   "box_area_fraction": {
+    "crop": {
+     "p10": 0.0007,
+     "median": 0.0024,
+     "p90": 0.0154
+    },
+    "weed": {
+     "p10": 0.0005,
+     "median": 0.0011,
+     "p90": 0.0035
+    }
+   },
+   "dimensions": {
+    "1280x720": 1917,
+    "1000x750": 240,
+    "640x360": 90,
+    "750x1000": 75,
+    "640x480": 69,
+    "480x384": 42,
+    "480x640": 15,
+    "384x480": 12
+   },
+   "formats": {
+    "JPEG/RGB": 2469
+   },
+   "exif_orientation": {
+    "None": 2469
+   },
+   "brightness_median": 78.4,
+   "dark_images_below_60": 806,
+   "images_with_black_fill_over_5pct": 1203
+  },
+  "valid": {
+   "images": 235,
+   "labels": 235,
+   "source_names": 235,
+   "boxes": {
+    "crop": 47,
+    "weed": 1558
+   },
+   "weed_box_share": 0.971,
+   "images_by_content": {
+    "weed_only": 218,
+    "crop_only": 7,
+    "both": 10
+   },
+   "boxes_per_image": {
+    "mean": 6.83,
+    "max": 23
+   },
+   "box_area_fraction": {
+    "crop": {
+     "p10": 0.0015,
+     "median": 0.0037,
+     "p90": 0.0176
+    },
+    "weed": {
+     "p10": 0.0005,
+     "median": 0.001,
+     "p90": 0.0029
+    }
+   },
+   "dimensions": {
+    "1280x720": 205,
+    "1000x750": 9,
+    "750x1000": 7,
+    "640x360": 7,
+    "640x480": 4,
+    "480x384": 2,
+    "360x640": 1
+   },
+   "formats": {
+    "JPEG/RGB": 235
+   },
+   "exif_orientation": {
+    "None": 235
+   },
+   "brightness_median": 117.8,
+   "dark_images_below_60": 0,
+   "images_with_black_fill_over_5pct": 0
+  },
+  "test": {
+   "images": 118,
+   "labels": 118,
+   "source_names": 118,
+   "boxes": {
+    "crop": 85,
+    "weed": 696
+   },
+   "weed_box_share": 0.891,
+   "images_by_content": {
+    "weed_only": 102,
+    "crop_only": 9,
+    "both": 7
+   },
+   "boxes_per_image": {
+    "mean": 6.62,
+    "max": 27
+   },
+   "box_area_fraction": {
+    "crop": {
+     "p10": 0.0009,
+     "median": 0.0026,
+     "p90": 0.0182
+    },
+    "weed": {
+     "p10": 0.0004,
+     "median": 0.001,
+     "p90": 0.0026
+    }
+   },
+   "dimensions": {
+    "1280x720": 91,
+    "1000x750": 12,
+    "640x360": 6,
+    "480x384": 3,
+    "750x1000": 2,
+    "640x480": 1,
+    "480x640": 1,
+    "384x480": 1
+   },
+   "formats": {
+    "JPEG/RGB": 118
+   },
+   "exif_orientation": {
+    "None": 118
+   },
+   "brightness_median": 117.4,
+   "dark_images_below_60": 0,
+   "images_with_black_fill_over_5pct": 0
+  }
+ },
+ "boxes_total": {
+  "crop": 894,
+  "weed": 14025
+ }
+}

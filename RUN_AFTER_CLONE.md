@@ -21,5 +21,6 @@ AI Studio:
     scripts\run_studio.bat
 
 Then open http://127.0.0.1:8000/health or the Live tab. A folder of images plays once and then stops, and its
-result is marked old ("stale"). Datasets are not in this repository, so training needs your own.
+result is marked old ("stale"). Dataset v2.5 is in ai_engine/data/processed/v2.5 (private use; keep the credits in
+docs/ai/attribution.md). No model has been trained on it yet.
 API: docs/ai/inference_service_api.md. Do not run scripts\setup_windows.bat in this copy.

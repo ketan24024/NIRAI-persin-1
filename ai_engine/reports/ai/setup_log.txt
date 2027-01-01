@@ -1,0 +1,207 @@
+NIRAI setup 01-01-2027 11:10:51.87 
+
+===== ..\.venv\Scripts\python.exe -m pip install -r requirements-service.txt 
+Collecting fastapi==0.170.9 (from -r requirements-service.txt (line 2))
+  Downloading fastapi-0.170.9-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn==0.58.0 (from -r requirements-service.txt (line 3))
+  Using cached uvicorn-0.58.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting streamlit==1.69.0 (from -r requirements-service.txt (line 4))
+  Downloading streamlit-1.69.0-py3-none-any.whl.metadata (14 kB)
+Collecting httpx==0.29.0 (from -r requirements-service.txt (line 5))
+  Using cached httpx-0.29.0-py3-none-any.whl.metadata (7.1 kB)
+Collecting websockets==17.4 (from -r requirements-service.txt (line 6))
+  Using cached websockets-17.4-cp313-cp313-win_amd64.whl.metadata (6.5 kB)
+Requirement already satisfied: psutil in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from -r requirements-service.txt (line 7)) (7.2.2)
+Collecting starlette>=1.6.0 (from fastapi==0.170.9->-r requirements-service.txt (line 2))
+  Using cached starlette-1.11.2-py3-none-any.whl.metadata (6.8 kB)
+Requirement already satisfied: anyio>=4.1.0 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from fastapi==0.170.9->-r requirements-service.txt (line 2)) (4.16.0)
+Collecting pydantic>=2.9.0 (from fastapi==0.170.9->-r requirements-service.txt (line 2))
+  Using cached pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Requirement already satisfied: typing-extensions>=4.13.0 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from fastapi==0.170.9->-r requirements-service.txt (line 2)) (4.16.0)
+Collecting typing-inspection>=0.4.2 (from fastapi==0.170.9->-r requirements-service.txt (line 2))
+  Using cached typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi==0.170.9->-r requirements-service.txt (line 2))
+  Using cached annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Collecting opentelemetry-api>=1.44.0 (from fastapi==0.170.9->-r requirements-service.txt (line 2))
+  Using cached opentelemetry_api-1.46.2-py3-none-any.whl.metadata (1.5 kB)
+Collecting click>=7.0 (from uvicorn==0.58.0->-r requirements-service.txt (line 3))
+  Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: h11>=0.8 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from uvicorn==0.58.0->-r requirements-service.txt (line 3)) (0.16.0)
+Collecting altair!=5.4.0,!=5.4.1,<7,>=5.0.0 (from streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Using cached altair-6.4.0-py3-none-any.whl.metadata (9.7 kB)
+Requirement already satisfied: numpy<3,>=1.25.0 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from streamlit==1.69.0->-r requirements-service.txt (line 4)) (2.5.5)
+Requirement already satisfied: packaging>=20 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from streamlit==1.69.0->-r requirements-service.txt (line 4)) (26.4)
+Collecting pandas<4,>=1.5.3 (from streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Using cached pandas-3.1.2-cp313-cp313-win_amd64.whl.metadata (16 kB)
+Requirement already satisfied: pillow<14,>=9.2.0 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from streamlit==1.69.0->-r requirements-service.txt (line 4)) (13.0.0)
+Collecting pydeck<1,>=0.8.0b4 (from streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Downloading pydeck-0.9.4-py2.py3-none-any.whl.metadata (4.2 kB)
+Requirement already satisfied: protobuf<8,>=5.26.1 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from streamlit==1.69.0->-r requirements-service.txt (line 4)) (7.37.1)
+Collecting pyarrow!=25.0.0,<27,>=12.0.0 (from streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Using cached pyarrow-26.0.1-cp313-cp313-win_amd64.whl.metadata (3.0 kB)
+Requirement already satisfied: requests<3,>=2.27 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from streamlit==1.69.0->-r requirements-service.txt (line 4)) (2.34.2)
+Collecting python-multipart<1,>=0.0.10 (from streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Downloading python_multipart-0.0.37-py3-none-any.whl.metadata (6.5 kB)
+Collecting itsdangerous<3,>=2.1.2 (from streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Using cached itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Collecting watchdog<8,>=2.2.0 (from streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Using cached watchdog-7.1.1-py3-none-win_amd64.whl.metadata (69 kB)
+Requirement already satisfied: certifi in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from httpx==0.29.0->-r requirements-service.txt (line 5)) (2026.11.20)
+Collecting httpcore==1.* (from httpx==0.29.0->-r requirements-service.txt (line 5))
+  Using cached httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Requirement already satisfied: idna in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from httpx==0.29.0->-r requirements-service.txt (line 5)) (3.22)
+Requirement already satisfied: jinja2 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit==1.69.0->-r requirements-service.txt (line 4)) (3.1.6)
+Collecting jsonschema>=4.18.0 (from altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Using cached jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting narwhals>=2.4.0 (from altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Using cached narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: python-dateutil>=2.9.0 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from pandas<4,>=1.5.3->streamlit==1.69.0->-r requirements-service.txt (line 4)) (4.0.0)
+Requirement already satisfied: tzdata in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from pandas<4,>=1.5.3->streamlit==1.69.0->-r requirements-service.txt (line 4)) (2026.6)
+Requirement already satisfied: charset_normalizer<4,>=2 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from requests<3,>=2.27->streamlit==1.69.0->-r requirements-service.txt (line 4)) (3.5.3)
+Requirement already satisfied: urllib3<3,>=1.26 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from requests<3,>=2.27->streamlit==1.69.0->-r requirements-service.txt (line 4)) (2.8.1)
+Requirement already satisfied: MarkupSafe>=2.0 in D:\PROJECTS\cmr\NIRAI\.venv\Lib\site-packages (from jinja2->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit==1.69.0->-r requirements-service.txt (line 4)) (3.0.4)
+Collecting attrs>=22.2.0 (from jsonschema>=4.18.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Downloading attrs-26.2.0-py3-none-any.whl.metadata (10 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4.18.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema>=4.18.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Using cached referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.25.0 (from jsonschema>=4.18.0->altair!=5.4.0,!=5.4.1,<7,>=5.0.0->streamlit==1.69.0->-r requirements-service.txt (line 4))
+  Downloading rpds_py-2026.12.2-cp313-cp313-win_amd64.whl.metadata (4.2 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi==0.170.9->-r requirements-service.txt (line 2))
+  Downloading annotated_types-0.9.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.5 (from pydantic>=2.9.0->fastapi==0.170.9->-r requirements-service.txt (line 2))
+  Using cached pydantic_core-2.50.5-cp313-cp313-win_amd64.whl.metadata (6.7 kB)
+Downloading fastapi-0.170.9-py3-none-any.whl (171 kB)
+Using cached uvicorn-0.58.0-py3-none-any.whl (89 kB)
+Downloading streamlit-1.69.0-py3-none-any.whl (11.6 MB)
+   ---------------------------------------- 11.6/11.6 MB 11.8 MB/s  0:00:01
+Using cached websockets-17.4-cp313-cp313-win_amd64.whl (219 kB)
+Using cached httpx-0.29.0-py3-none-any.whl (73 kB)
+Using cached altair-6.4.0-py3-none-any.whl (799 kB)
+Using cached click-8.5.1-py3-none-any.whl (126 kB)
+Using cached httpcore-1.0.9-py3-none-any.whl (78 kB)
+Using cached itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Using cached pandas-3.1.2-cp313-cp313-win_amd64.whl (10.7 MB)
+Using cached pyarrow-26.0.1-cp313-cp313-win_amd64.whl (29.0 MB)
+Downloading pydeck-0.9.4-py2.py3-none-any.whl (13.1 MB)
+   ---------------------------------------- 13.1/13.1 MB 19.2 MB/s  0:00:00
+Downloading python_multipart-0.0.37-py3-none-any.whl (33 kB)
+Using cached starlette-1.11.2-py3-none-any.whl (81 kB)
+Using cached watchdog-7.1.1-py3-none-win_amd64.whl (116 kB)
+Using cached annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Using cached jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Downloading attrs-26.2.0-py3-none-any.whl (70 kB)
+Using cached jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Using cached narwhals-2.31.0-py3-none-any.whl (510 kB)
+Using cached opentelemetry_api-1.46.2-py3-none-any.whl (66 kB)
+Using cached pydantic-2.14.4-py3-none-any.whl (494 kB)
+Using cached pydantic_core-2.50.5-cp313-cp313-win_amd64.whl (2.3 MB)
+Downloading annotated_types-0.9.0-py3-none-any.whl (13 kB)
+Using cached referencing-0.37.0-py3-none-any.whl (26 kB)
+Downloading rpds_py-2026.12.2-cp313-cp313-win_amd64.whl (233 kB)
+Using cached typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Installing collected packages: websockets, watchdog, typing-inspection, rpds-py, python-multipart, pydantic-core, pyarrow, opentelemetry-api, narwhals, itsdangerous, httpcore, click, attrs, annotated-types, annotated-doc, uvicorn, starlette, referencing, pydeck, pydantic, pandas, httpx, jsonschema-specifications, fastapi, jsonschema, altair, streamlit
+
+Successfully installed altair-6.4.0 annotated-doc-0.0.7 annotated-types-0.9.0 attrs-26.2.0 click-8.5.1 fastapi-0.170.9 httpcore-1.0.9 httpx-0.29.0 itsdangerous-2.2.0 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 narwhals-2.31.0 opentelemetry-api-1.46.2 pandas-3.1.2 pyarrow-26.0.1 pydantic-2.14.4 pydantic-core-2.50.5 pydeck-0.9.4 python-multipart-0.0.37 referencing-0.37.0 rpds-py-2026.12.2 starlette-1.11.2 streamlit-1.69.0 typing-inspection-0.4.5 uvicorn-0.58.0 watchdog-7.1.1 websockets-17.4
+EXIT 0 : ..\.venv\Scripts\python.exe -m pip install -r requirements-service.txt 
+
+===== ..\.venv\Scripts\python.exe -m pip check 
+No broken requirements found.
+EXIT 0 : ..\.venv\Scripts\python.exe -m pip check 
+
+===== ..\.venv\Scripts\python.exe -m pytest -q -rs -p no:cacheprovider 
+........................................................................ [ 53%]
+...............................................................          [100%]
+135 passed in 54.63s
+EXIT 0 : ..\.venv\Scripts\python.exe -m pytest -q -rs -p no:cacheprovider 
+
+===== ..\.venv\Scripts\python.exe -m export.verify_release --release releases/0.2.0 
+YOLO11n summary (fused): 101 layers, 2,597,294 parameters, 0 gradients, 6.4 GFLOPs
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+# Release verification
+
+Release `releases/0.2.0`.
+
+## Environment
+
+- when: 2027-01-01T11:12:46
+- system: Windows-11-10.0.26300-SP0
+- processor: Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+- python: 3.13.15
+- torch: 2.16.0
+- ultralytics: 8.4.253
+- onnxruntime: 1.32.0
+- ai-edge-litert: 2.5.0
+- numpy: 2.5.5
+- opencv-python: 5.1.0.95
+
+## Checks
+
+| Check | Result |
+|---|---|
+| release files match manifest.json | PASS |
+| pytorch: inference, boxes, classes, confidence (97 images) | PASS |
+| pytorch: boxes map back to frame pixels (scale and offset, worst IoU 0.995) | PASS |
+| onnx: inference, boxes, classes, confidence (97 images) | PASS |
+| onnx: boxes map back to frame pixels (scale and offset, worst IoU 0.995) | PASS |
+| tflite: inference, boxes, classes, confidence (97 images) | PASS |
+| tflite: boxes map back to frame pixels (scale and offset, worst IoU 0.995) | PASS |
+| onnx vs pytorch | PASS 97/97 images; worst IoU 1.000, worst confidence difference 0.0000 (over matching images) |
+| tflite vs pytorch | PASS 97/97 images; worst IoU 1.000, worst confidence difference 0.0001 (over matching images) |
+| pytorch vs expected output shipped in the release | PASS 11/11 images; worst IoU 1.000, worst confidence difference 0.0000 (over matching images) |
+| onnx vs expected output shipped in the release | PASS 11/11 images; worst IoU 1.000, worst confidence difference 0.0000 (over matching images) |
+| tflite vs expected output shipped in the release | PASS 11/11 images; worst IoU 1.000, worst confidence difference 0.0000 (over matching images) |
+
+## Speed and size
+
+CPU, one frame at a time, 50 frames after warm-up, includes preprocessing and NMS.
+
+| Format | Size MB | Load s | Median ms | 95th percentile ms |
+|---|---|---|---|---|
+| pytorch | 5.48 | 1.96 | 46.4 | 52.9 |
+| onnx | 10.57 | 0.23 | 19.0 | 22.1 |
+| tflite | 10.62 | 0.04 | 76.1 | 82.2 |
+
+## Resolution sensitivity (information, not pass/fail)
+
+Fixed images whose number of detections changes when the same photo is enlarged 2x (bilinear):
+
+- pytorch: 2/11
+- onnx: 2/11
+- tflite: 2/11
+EXIT 0 : ..\.venv\Scripts\python.exe -m export.verify_release --release releases/0.2.0 
+
+===== ..\.venv\Scripts\python.exe -m tools.measure_service --seconds 30 
+YOLO11n summary (fused): 101 layers, 2,597,294 parameters, 0 gradients, 6.4 GFLOPs
+{
+  "source": "SIMULATED (saved images), not a camera",
+  "received": 287,
+  "processed": 287,
+  "malformed": 0,
+  "invalid": 0,
+  "model_errors": 0,
+  "reconnects": 0,
+  "dropped": 0,
+  "receive_fps": 9.5,
+  "inference_ms": {
+    "mean": 69.0,
+    "p95": 90.6
+  },
+  "receive_to_result_ms": {
+    "mean": 69.1,
+    "p95": 90.8
+  },
+  "inference_fps": 9.6,
+  "duration_s": 30.0,
+  "model_load_s": 1.8,
+  "process_cpu_percent_of_one_core": 1361,
+  "process_ram_mb": 294,
+  "gpu": "none used",
+  "system": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 20,
+    "ram_gb": 15.7
+  }
+}
+EXIT 0 : ..\.venv\Scripts\python.exe -m tools.measure_service --seconds 30 

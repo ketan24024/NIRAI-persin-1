@@ -1,0 +1,13 @@
+{
+  "dataset_version": "9573007f63c5",
+  "name": "v2.5",
+  "derived_from": "f1cdaec2f1c8",
+  "excluded_images": 3,
+  "added_boxes": 2,
+  "images": 543,
+  "per_split": {
+    "train": 377,
+    "val": 80,
+    "test": 86
+  }
+}

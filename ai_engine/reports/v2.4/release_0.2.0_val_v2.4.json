@@ -1,0 +1,364 @@
+{
+  "model": "releases/0.2.0/weights/best.pt",
+  "size_mb": 5.48,
+  "split": "val",
+  "images": 80,
+  "boxes": 185,
+  "dataset_version": "f1cdaec2f1c8",
+  "confidence": {
+    "crop": 0.4,
+    "weed": 0.55
+  },
+  "nms_iou": 0.45,
+  "operating_point": {
+    "per_class": {
+      "crop": {
+        "support": 120,
+        "tp": 83,
+        "fp": 22,
+        "fn": 37,
+        "precision": 0.79,
+        "recall": 0.692,
+        "f1": 0.738
+      },
+      "weed": {
+        "support": 65,
+        "tp": 25,
+        "fp": 11,
+        "fn": 40,
+        "precision": 0.694,
+        "recall": 0.385,
+        "f1": 0.495
+      }
+    },
+    "confusion": [
+      [
+        83,
+        6,
+        31
+      ],
+      [
+        4,
+        25,
+        36
+      ],
+      [
+        18,
+        5,
+        0
+      ]
+    ],
+    "crop_as_weed": 7
+  },
+  "brightness": {
+    "darkest third": {
+      "images": 27,
+      "crop": 0.625,
+      "weed": 0.273
+    },
+    "middle third": {
+      "images": 26,
+      "crop": 0.806,
+      "weed": 0.6
+    },
+    "brightest third": {
+      "images": 27,
+      "crop": 0.659,
+      "weed": 0.625
+    }
+  },
+  "size_recall": {
+    "small (<1% of image)": [
+      7,
+      19
+    ],
+    "medium (1-10%)": [
+      21,
+      67
+    ],
+    "large (>10%)": [
+      80,
+      99
+    ]
+  },
+  "perturbations": {
+    "dark x0.4": {
+      "per_class": {
+        "crop": {
+          "support": 120,
+          "tp": 82,
+          "fp": 31,
+          "fn": 38,
+          "precision": 0.726,
+          "recall": 0.683,
+          "f1": 0.704
+        },
+        "weed": {
+          "support": 65,
+          "tp": 21,
+          "fp": 12,
+          "fn": 44,
+          "precision": 0.636,
+          "recall": 0.323,
+          "f1": 0.429
+        }
+      },
+      "confusion": [
+        [
+          82,
+          5,
+          33
+        ],
+        [
+          3,
+          21,
+          41
+        ],
+        [
+          28,
+          7,
+          0
+        ]
+      ],
+      "crop_as_weed": 7
+    },
+    "over-exposed": {
+      "per_class": {
+        "crop": {
+          "support": 120,
+          "tp": 54,
+          "fp": 4,
+          "fn": 66,
+          "precision": 0.931,
+          "recall": 0.45,
+          "f1": 0.607
+        },
+        "weed": {
+          "support": 65,
+          "tp": 12,
+          "fp": 21,
+          "fn": 53,
+          "precision": 0.364,
+          "recall": 0.185,
+          "f1": 0.245
+        }
+      },
+      "confusion": [
+        [
+          54,
+          17,
+          49
+        ],
+        [
+          0,
+          12,
+          53
+        ],
+        [
+          4,
+          4,
+          0
+        ]
+      ],
+      "crop_as_weed": 17
+    },
+    "blur sigma 2.5": {
+      "per_class": {
+        "crop": {
+          "support": 120,
+          "tp": 34,
+          "fp": 6,
+          "fn": 86,
+          "precision": 0.85,
+          "recall": 0.283,
+          "f1": 0.425
+        },
+        "weed": {
+          "support": 65,
+          "tp": 13,
+          "fp": 12,
+          "fn": 52,
+          "precision": 0.52,
+          "recall": 0.2,
+          "f1": 0.289
+        }
+      },
+      "confusion": [
+        [
+          34,
+          12,
+          74
+        ],
+        [
+          2,
+          13,
+          50
+        ],
+        [
+          4,
+          0,
+          0
+        ]
+      ],
+      "crop_as_weed": 12
+    },
+    "rotated 90": {
+      "per_class": {
+        "crop": {
+          "support": 120,
+          "tp": 75,
+          "fp": 28,
+          "fn": 45,
+          "precision": 0.728,
+          "recall": 0.625,
+          "f1": 0.673
+        },
+        "weed": {
+          "support": 65,
+          "tp": 30,
+          "fp": 31,
+          "fn": 35,
+          "precision": 0.492,
+          "recall": 0.462,
+          "f1": 0.476
+        }
+      },
+      "confusion": [
+        [
+          75,
+          8,
+          37
+        ],
+        [
+          4,
+          30,
+          31
+        ],
+        [
+          24,
+          23,
+          0
+        ]
+      ],
+      "crop_as_weed": 9
+    }
+  },
+  "sources": {
+    "figshare_sesame": {
+      "images": 37,
+      "per_class": {
+        "crop": {
+          "support": 57,
+          "tp": 36,
+          "fp": 8,
+          "fn": 21,
+          "precision": 0.818,
+          "recall": 0.632,
+          "f1": 0.713
+        },
+        "weed": {
+          "support": 53,
+          "tp": 17,
+          "fp": 9,
+          "fn": 36,
+          "precision": 0.654,
+          "recall": 0.321,
+          "f1": 0.43
+        }
+      },
+      "confusion": [
+        [
+          36,
+          6,
+          15
+        ],
+        [
+          4,
+          17,
+          32
+        ],
+        [
+          4,
+          3,
+          0
+        ]
+      ],
+      "crop_as_weed": 7
+    },
+    "sesame_cc0": {
+      "images": 43,
+      "per_class": {
+        "crop": {
+          "support": 63,
+          "tp": 47,
+          "fp": 14,
+          "fn": 16,
+          "precision": 0.77,
+          "recall": 0.746,
+          "f1": 0.758
+        },
+        "weed": {
+          "support": 12,
+          "tp": 8,
+          "fp": 2,
+          "fn": 4,
+          "precision": 0.8,
+          "recall": 0.667,
+          "f1": 0.727
+        }
+      },
+      "confusion": [
+        [
+          47,
+          0,
+          16
+        ],
+        [
+          0,
+          8,
+          4
+        ],
+        [
+          14,
+          2,
+          0
+        ]
+      ],
+      "crop_as_weed": 0
+    }
+  },
+  "gallery": {
+    "false_box": 8,
+    "missed_crop": 8,
+    "missed_weed": 8,
+    "crop_as_weed": 6,
+    "wrong_class": 8
+  },
+  "latency": {
+    "median_ms": 40.3,
+    "p95_ms": 48.4,
+    "runs": 40
+  },
+  "machine": "x86_64 CPU, 2 cores",
+  "ap": {
+    "per_class": {
+      "crop": {
+        "precision": 0.764,
+        "recall": 0.725,
+        "f1": 0.744,
+        "mAP50": 0.781,
+        "mAP50_95": 0.552
+      },
+      "weed": {
+        "precision": 0.514,
+        "recall": 0.569,
+        "f1": 0.54,
+        "mAP50": 0.525,
+        "mAP50_95": 0.326
+      }
+    },
+    "mAP50": 0.653,
+    "mAP50_95": 0.439,
+    "plots": "/tmp/n/ai_engine/runs/eval_val"
+  }
+}

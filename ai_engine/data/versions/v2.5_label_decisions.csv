@@ -1,0 +1,6 @@
+split,stem,change,reason,reviewer,date
+train,figshare_sesame__IMG20230423070220_jpg.rf.7d7b2225e10034023fcad71f58769c99,exclude image,Pair 8: plant class uncertain; image left out.,Ketan Guthala,2027-01-01
+train,figshare_sesame__IMG20230423070522_jpg.rf.1e2e6ab7038c81e6033599c446f48581,exclude image,Pair 11: inconsistent row boxing; left out.,Ketan Guthala,2027-01-01
+train,figshare_sesame__IMG_20230412_180644_jpg.rf.76b70f2573f9e87bae0dcdebac5af397,exclude image,Pair 11: inconsistent row boxing; left out.,Ketan Guthala,2027-01-01
+train,sesame_cc0__agri_0_1771,add box 0 0.650256 0.865648 0.699489 0.268704,"Pair 5: add missing crop box (projected from agri_0_4276, checked by eye).",Ketan Guthala,2027-01-01
+train,figshare_sesame__IMG20230423064936_jpg.rf.8f451842dc92fe1d3708681cc3c3a860,add box 1 0.900391 0.525000 0.096094 0.084375,Pair 15: add weed box on seedling (placed by eye).,Ketan Guthala,2027-01-01

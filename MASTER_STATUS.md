@@ -53,3 +53,12 @@ and the handover package unchanged. Report: `ai_engine/reports/v2.3/change_repor
 - 3 Model: Release 0.2.0 re-measured on the unchanged test set, same results. No new candidate trained; 0.2.0 retained.
 - 4 Inference/export: cloud checks pass, parity on 546/546 images. Android device verification pending (Person 2).
 - 5 Handover: documents in `docs/ai/final/`; package `handover/NIRAI_AI_handover_0.2.0_r3.zip`. Phone, camera, field and robot tests not done.
+
+## 2027-01-01 computer-based architecture
+Added: inference service (camera receiver, API, WebSocket), video frame extractor, AI Studio, guides.
+Release 0.2.0 and datasets unchanged. 135 tests passed in the cloud workspace; Windows run 11:1x passed 135/135
+(`ai_engine/reports/ai/setup_log.txt`). Camera tests are simulated. See `ai_engine/reports/ai/md_guide_status.md`.
+
+## 2027-01-01 Dataset v2.5
+Label decisions for pairs 5, 8, 11, 15 applied: 543 images (377/80/86), test unchanged, no training.
+Report: `ai_engine/reports/v2.5/change_report.md`.

@@ -1,0 +1,4 @@
+split,file,observation
+test,figshare_sesame__IMG20230423062718_jpg.rf.0dfa22f7eb16fbb5034eebb289b9ff59.jpg,review-sheet image 10: labelled crop; plant has spike-like flower heads unlike other sesame images - please check class
+test,figshare_sesame__IMG20230423064533_jpg.rf.1cc8d12ab0439edd2a10b944d86a77e3.jpg,review-sheet image 11: central plant with white tubular flower labelled weed; looks like sesame - please check class
+test,sesame_cc0__agri_0_1494.jpeg,review-sheet image 46: labelled weed; leaves look much like image 45 which is labelled crop - please check class

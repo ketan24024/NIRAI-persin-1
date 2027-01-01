@@ -1,6 +1,7 @@
 # data, models and generated output stay out of Git until the team agrees on LFS or an artifact store
 ai_engine/data/raw/*
 ai_engine/data/processed/*
+!ai_engine/data/processed/v2.5/
 ai_engine/data/working/*
 !ai_engine/data/**/.gitkeep
 ai_engine/models/
@@ -14,7 +15,6 @@ __pycache__/
 .pytest_cache/
 .venv/
 .env
-ai_engine/data/
 ai_engine/datasets/
-ai_engine/reports/
 _to_delete/
+*.cache

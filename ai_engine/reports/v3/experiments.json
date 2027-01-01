@@ -1,0 +1,602 @@
+{
+  "release_0.2.0": {
+    "imgsz": 416,
+    "ap": {
+      "per_class": {
+        "crop": {
+          "precision": 0.761,
+          "recall": 0.73,
+          "f1": 0.745,
+          "mAP50": 0.777,
+          "mAP50_95": 0.55
+        },
+        "weed": {
+          "precision": 0.506,
+          "recall": 0.561,
+          "f1": 0.532,
+          "mAP50": 0.513,
+          "mAP50_95": 0.321
+        }
+      },
+      "mAP50": 0.645,
+      "mAP50_95": 0.435,
+      "plots": "/home/claude/NIRAI/ai_engine/runs/eval_val"
+    },
+    "thresholds": {
+      "crop": 0.4,
+      "weed": 0.45
+    },
+    "operating_point": {
+      "per_class": {
+        "crop": {
+          "support": 122,
+          "tp": 85,
+          "fp": 23,
+          "fn": 37,
+          "precision": 0.787,
+          "recall": 0.697,
+          "f1": 0.739
+        },
+        "weed": {
+          "support": 66,
+          "tp": 30,
+          "fp": 19,
+          "fn": 36,
+          "precision": 0.612,
+          "recall": 0.455,
+          "f1": 0.522
+        }
+      },
+      "confusion": [
+        [
+          85,
+          8,
+          29
+        ],
+        [
+          5,
+          30,
+          31
+        ],
+        [
+          18,
+          11,
+          0
+        ]
+      ],
+      "crop_as_weed": 11
+    },
+    "weed_curve": {
+      "0.05": {
+        "precision": 0.24,
+        "recall": 0.758,
+        "f1": 0.365
+      },
+      "0.1": {
+        "precision": 0.322,
+        "recall": 0.697,
+        "f1": 0.44
+      },
+      "0.15": {
+        "precision": 0.364,
+        "recall": 0.652,
+        "f1": 0.467
+      },
+      "0.2": {
+        "precision": 0.412,
+        "recall": 0.606,
+        "f1": 0.491
+      },
+      "0.25": {
+        "precision": 0.444,
+        "recall": 0.545,
+        "f1": 0.49
+      },
+      "0.3": {
+        "precision": 0.486,
+        "recall": 0.515,
+        "f1": 0.5
+      },
+      "0.35": {
+        "precision": 0.525,
+        "recall": 0.485,
+        "f1": 0.504
+      },
+      "0.4": {
+        "precision": 0.577,
+        "recall": 0.455,
+        "f1": 0.508
+      },
+      "0.45": {
+        "precision": 0.612,
+        "recall": 0.455,
+        "f1": 0.522
+      },
+      "0.5": {
+        "precision": 0.65,
+        "recall": 0.394,
+        "f1": 0.491
+      },
+      "0.55": {
+        "precision": 0.694,
+        "recall": 0.379,
+        "f1": 0.49
+      },
+      "0.6": {
+        "precision": 0.697,
+        "recall": 0.348,
+        "f1": 0.465
+      },
+      "0.65": {
+        "precision": 0.677,
+        "recall": 0.318,
+        "f1": 0.433
+      },
+      "0.7": {
+        "precision": 0.741,
+        "recall": 0.303,
+        "f1": 0.43
+      },
+      "0.75": {
+        "precision": 0.833,
+        "recall": 0.227,
+        "f1": 0.357
+      },
+      "0.8": {
+        "precision": 0.909,
+        "recall": 0.152,
+        "f1": 0.26
+      }
+    }
+  },
+  "e1_ft416_aug": {
+    "imgsz": 416,
+    "ap": {
+      "per_class": {
+        "crop": {
+          "precision": 0.791,
+          "recall": 0.77,
+          "f1": 0.781,
+          "mAP50": 0.83,
+          "mAP50_95": 0.541
+        },
+        "weed": {
+          "precision": 0.53,
+          "recall": 0.581,
+          "f1": 0.554,
+          "mAP50": 0.537,
+          "mAP50_95": 0.294
+        }
+      },
+      "mAP50": 0.684,
+      "mAP50_95": 0.417,
+      "plots": "/home/claude/NIRAI/ai_engine/runs/eval_val"
+    },
+    "thresholds": {
+      "crop": 0.25,
+      "weed": 0.45
+    },
+    "operating_point": {
+      "per_class": {
+        "crop": {
+          "support": 122,
+          "tp": 101,
+          "fp": 44,
+          "fn": 21,
+          "precision": 0.697,
+          "recall": 0.828,
+          "f1": 0.757
+        },
+        "weed": {
+          "support": 66,
+          "tp": 28,
+          "fp": 11,
+          "fn": 38,
+          "precision": 0.718,
+          "recall": 0.424,
+          "f1": 0.533
+        }
+      },
+      "confusion": [
+        [
+          101,
+          3,
+          18
+        ],
+        [
+          9,
+          28,
+          29
+        ],
+        [
+          35,
+          8,
+          0
+        ]
+      ],
+      "crop_as_weed": 4
+    },
+    "weed_curve": {
+      "0.05": {
+        "precision": 0.219,
+        "recall": 0.712,
+        "f1": 0.335
+      },
+      "0.1": {
+        "precision": 0.294,
+        "recall": 0.636,
+        "f1": 0.402
+      },
+      "0.15": {
+        "precision": 0.371,
+        "recall": 0.591,
+        "f1": 0.456
+      },
+      "0.2": {
+        "precision": 0.424,
+        "recall": 0.545,
+        "f1": 0.477
+      },
+      "0.25": {
+        "precision": 0.471,
+        "recall": 0.5,
+        "f1": 0.485
+      },
+      "0.3": {
+        "precision": 0.532,
+        "recall": 0.5,
+        "f1": 0.516
+      },
+      "0.35": {
+        "precision": 0.588,
+        "recall": 0.455,
+        "f1": 0.513
+      },
+      "0.4": {
+        "precision": 0.674,
+        "recall": 0.439,
+        "f1": 0.532
+      },
+      "0.45": {
+        "precision": 0.718,
+        "recall": 0.424,
+        "f1": 0.533
+      },
+      "0.5": {
+        "precision": 0.688,
+        "recall": 0.333,
+        "f1": 0.449
+      },
+      "0.55": {
+        "precision": 0.677,
+        "recall": 0.318,
+        "f1": 0.433
+      },
+      "0.6": {
+        "precision": 0.679,
+        "recall": 0.288,
+        "f1": 0.404
+      },
+      "0.65": {
+        "precision": 0.696,
+        "recall": 0.242,
+        "f1": 0.36
+      },
+      "0.7": {
+        "precision": 0.714,
+        "recall": 0.227,
+        "f1": 0.345
+      },
+      "0.75": {
+        "precision": 0.688,
+        "recall": 0.167,
+        "f1": 0.268
+      },
+      "0.8": {
+        "precision": 0.75,
+        "recall": 0.136,
+        "f1": 0.231
+      }
+    }
+  },
+  "e2_ft640_stopped9": {
+    "imgsz": 640,
+    "ap": {
+      "per_class": {
+        "crop": {
+          "precision": 0.694,
+          "recall": 0.738,
+          "f1": 0.715,
+          "mAP50": 0.774,
+          "mAP50_95": 0.397
+        },
+        "weed": {
+          "precision": 0.468,
+          "recall": 0.591,
+          "f1": 0.522,
+          "mAP50": 0.477,
+          "mAP50_95": 0.227
+        }
+      },
+      "mAP50": 0.625,
+      "mAP50_95": 0.312,
+      "plots": "/home/claude/NIRAI/ai_engine/runs/eval_val"
+    },
+    "thresholds": {
+      "crop": 0.3,
+      "weed": 0.35
+    },
+    "operating_point": {
+      "per_class": {
+        "crop": {
+          "support": 122,
+          "tp": 92,
+          "fp": 43,
+          "fn": 30,
+          "precision": 0.681,
+          "recall": 0.754,
+          "f1": 0.716
+        },
+        "weed": {
+          "support": 66,
+          "tp": 35,
+          "fp": 35,
+          "fn": 31,
+          "precision": 0.5,
+          "recall": 0.53,
+          "f1": 0.515
+        }
+      },
+      "confusion": [
+        [
+          92,
+          8,
+          22
+        ],
+        [
+          7,
+          35,
+          24
+        ],
+        [
+          36,
+          27,
+          0
+        ]
+      ],
+      "crop_as_weed": 12
+    },
+    "weed_curve": {
+      "0.05": {
+        "precision": 0.155,
+        "recall": 0.788,
+        "f1": 0.259
+      },
+      "0.1": {
+        "precision": 0.221,
+        "recall": 0.712,
+        "f1": 0.337
+      },
+      "0.15": {
+        "precision": 0.274,
+        "recall": 0.682,
+        "f1": 0.391
+      },
+      "0.2": {
+        "precision": 0.323,
+        "recall": 0.652,
+        "f1": 0.432
+      },
+      "0.25": {
+        "precision": 0.396,
+        "recall": 0.636,
+        "f1": 0.488
+      },
+      "0.3": {
+        "precision": 0.448,
+        "recall": 0.591,
+        "f1": 0.51
+      },
+      "0.35": {
+        "precision": 0.5,
+        "recall": 0.53,
+        "f1": 0.515
+      },
+      "0.4": {
+        "precision": 0.556,
+        "recall": 0.455,
+        "f1": 0.5
+      },
+      "0.45": {
+        "precision": 0.578,
+        "recall": 0.394,
+        "f1": 0.468
+      },
+      "0.5": {
+        "precision": 0.55,
+        "recall": 0.333,
+        "f1": 0.415
+      },
+      "0.55": {
+        "precision": 0.571,
+        "recall": 0.242,
+        "f1": 0.34
+      },
+      "0.6": {
+        "precision": 0.571,
+        "recall": 0.182,
+        "f1": 0.276
+      },
+      "0.65": {
+        "precision": 0.643,
+        "recall": 0.136,
+        "f1": 0.225
+      },
+      "0.7": {
+        "precision": 0.7,
+        "recall": 0.106,
+        "f1": 0.184
+      },
+      "0.75": {
+        "precision": 0.75,
+        "recall": 0.091,
+        "f1": 0.162
+      },
+      "0.8": {
+        "precision": 1.0,
+        "recall": 0.045,
+        "f1": 0.087
+      }
+    }
+  },
+  "e4_ft416_v21": {
+    "imgsz": 416,
+    "ap": {
+      "per_class": {
+        "crop": {
+          "precision": 0.796,
+          "recall": 0.77,
+          "f1": 0.783,
+          "mAP50": 0.812,
+          "mAP50_95": 0.53
+        },
+        "weed": {
+          "precision": 0.563,
+          "recall": 0.527,
+          "f1": 0.544,
+          "mAP50": 0.55,
+          "mAP50_95": 0.306
+        }
+      },
+      "mAP50": 0.681,
+      "mAP50_95": 0.418,
+      "plots": "/home/claude/NIRAI/ai_engine/runs/eval_val"
+    },
+    "thresholds": {
+      "crop": 0.35,
+      "weed": 0.4
+    },
+    "operating_point": {
+      "per_class": {
+        "crop": {
+          "support": 122,
+          "tp": 98,
+          "fp": 36,
+          "fn": 24,
+          "precision": 0.731,
+          "recall": 0.803,
+          "f1": 0.766
+        },
+        "weed": {
+          "support": 66,
+          "tp": 31,
+          "fp": 20,
+          "fn": 35,
+          "precision": 0.608,
+          "recall": 0.47,
+          "f1": 0.53
+        }
+      },
+      "confusion": [
+        [
+          98,
+          5,
+          19
+        ],
+        [
+          7,
+          31,
+          28
+        ],
+        [
+          29,
+          15,
+          0
+        ]
+      ],
+      "crop_as_weed": 7
+    },
+    "weed_curve": {
+      "0.05": {
+        "precision": 0.208,
+        "recall": 0.758,
+        "f1": 0.327
+      },
+      "0.1": {
+        "precision": 0.3,
+        "recall": 0.727,
+        "f1": 0.425
+      },
+      "0.15": {
+        "precision": 0.358,
+        "recall": 0.667,
+        "f1": 0.466
+      },
+      "0.2": {
+        "precision": 0.385,
+        "recall": 0.636,
+        "f1": 0.48
+      },
+      "0.25": {
+        "precision": 0.425,
+        "recall": 0.561,
+        "f1": 0.484
+      },
+      "0.3": {
+        "precision": 0.5,
+        "recall": 0.53,
+        "f1": 0.515
+      },
+      "0.35": {
+        "precision": 0.561,
+        "recall": 0.485,
+        "f1": 0.52
+      },
+      "0.4": {
+        "precision": 0.608,
+        "recall": 0.47,
+        "f1": 0.53
+      },
+      "0.45": {
+        "precision": 0.684,
+        "recall": 0.394,
+        "f1": 0.5
+      },
+      "0.5": {
+        "precision": 0.743,
+        "recall": 0.394,
+        "f1": 0.515
+      },
+      "0.55": {
+        "precision": 0.735,
+        "recall": 0.379,
+        "f1": 0.5
+      },
+      "0.6": {
+        "precision": 0.808,
+        "recall": 0.318,
+        "f1": 0.457
+      },
+      "0.65": {
+        "precision": 0.783,
+        "recall": 0.273,
+        "f1": 0.404
+      },
+      "0.7": {
+        "precision": 0.762,
+        "recall": 0.242,
+        "f1": 0.368
+      },
+      "0.75": {
+        "precision": 0.75,
+        "recall": 0.182,
+        "f1": 0.293
+      },
+      "0.8": {
+        "precision": 0.786,
+        "recall": 0.167,
+        "f1": 0.275
+      }
+    }
+  }
+}

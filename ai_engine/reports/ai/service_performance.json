@@ -1,0 +1,30 @@
+{
+  "source": "SIMULATED (saved images), not a camera",
+  "received": 287,
+  "processed": 287,
+  "malformed": 0,
+  "invalid": 0,
+  "model_errors": 0,
+  "reconnects": 0,
+  "dropped": 0,
+  "receive_fps": 9.5,
+  "inference_ms": {
+    "mean": 69.0,
+    "p95": 90.6
+  },
+  "receive_to_result_ms": {
+    "mean": 69.1,
+    "p95": 90.8
+  },
+  "inference_fps": 9.6,
+  "duration_s": 30.0,
+  "model_load_s": 1.8,
+  "process_cpu_percent_of_one_core": 1361,
+  "process_ram_mb": 294,
+  "gpu": "none used",
+  "system": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 20,
+    "ram_gb": 15.7
+  }
+}

@@ -1,0 +1,2 @@
+split,file,box_number,old_class,new_class,x,y,w,h,reason,certainty,reviewer,review_date
+train,figshare_sesame__IMG20230423070220_jpg.rf.7d7b2225e10034023fcad71f58769c99.jpg,2,0,1,0.81953125,0.0625,0.2890625,0.125,"Both images show the same small plant. Its compound-looking leaflet arrangement visually favours a weed classification over sesame. This is a provisional visual decision, not a confirmed botanical identification.","provisional visual decision, not a confirmed botanical identification",Ketan Guthala,2026-12-28

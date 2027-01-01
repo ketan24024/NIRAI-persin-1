@@ -1,0 +1,21 @@
+{
+  "coco_yolo11n": {
+    "passed": true,
+    "detections": [
+      "bus",
+      "person",
+      "person",
+      "person",
+      "person"
+    ],
+    "first_call_ms": 136
+  },
+  "nirai_interim_checkpoint": {
+    "passed": true,
+    "image": "ambiguous_dry.jpg",
+    "detections": [
+      "weed"
+    ],
+    "first_call_ms": 69
+  }
+}

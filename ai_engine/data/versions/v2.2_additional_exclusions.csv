@@ -1,0 +1,2 @@
+split,source,file,decision,reason,reviewer,review_date
+train,sesame_cc0,agri_0_462.jpeg,exclude,"It is a mirrored near-duplicate of excluded image agri_0_1858.jpeg, with a conflicting class label. Keeping it could introduce contradictory training examples.",Ketan Guthala,2026-12-27

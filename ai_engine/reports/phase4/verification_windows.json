@@ -1,0 +1,56 @@
+{
+  "environment": {
+    "when": "2027-01-01T11:12:46",
+    "system": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "python": "3.13.15",
+    "torch": "2.16.0",
+    "ultralytics": "8.4.253",
+    "onnxruntime": "1.32.0",
+    "ai-edge-litert": "2.5.0",
+    "numpy": "2.5.5",
+    "opencv-python": "5.1.0.95"
+  },
+  "checks": {
+    "release files match manifest.json": "PASS",
+    "pytorch: inference, boxes, classes, confidence (97 images)": "PASS",
+    "pytorch: boxes map back to frame pixels (scale and offset, worst IoU 0.995)": "PASS",
+    "onnx: inference, boxes, classes, confidence (97 images)": "PASS",
+    "onnx: boxes map back to frame pixels (scale and offset, worst IoU 0.995)": "PASS",
+    "tflite: inference, boxes, classes, confidence (97 images)": "PASS",
+    "tflite: boxes map back to frame pixels (scale and offset, worst IoU 0.995)": "PASS",
+    "onnx vs pytorch": "PASS 97/97 images; worst IoU 1.000, worst confidence difference 0.0000 (over matching images)",
+    "tflite vs pytorch": "PASS 97/97 images; worst IoU 1.000, worst confidence difference 0.0001 (over matching images)",
+    "pytorch vs expected output shipped in the release": "PASS 11/11 images; worst IoU 1.000, worst confidence difference 0.0000 (over matching images)",
+    "onnx vs expected output shipped in the release": "PASS 11/11 images; worst IoU 1.000, worst confidence difference 0.0000 (over matching images)",
+    "tflite vs expected output shipped in the release": "PASS 11/11 images; worst IoU 1.000, worst confidence difference 0.0000 (over matching images)"
+  },
+  "speed": [
+    {
+      "format": "pytorch",
+      "size_mb": 5.48,
+      "load_s": 1.96,
+      "median_ms": 46.4,
+      "p95_ms": 52.9
+    },
+    {
+      "format": "onnx",
+      "size_mb": 10.57,
+      "load_s": 0.23,
+      "median_ms": 19.0,
+      "p95_ms": 22.1
+    },
+    {
+      "format": "tflite",
+      "size_mb": 10.62,
+      "load_s": 0.04,
+      "median_ms": 76.1,
+      "p95_ms": 82.2
+    }
+  ],
+  "resolution_sensitivity": {
+    "pytorch": "2/11",
+    "onnx": "2/11",
+    "tflite": "2/11"
+  }
+}
